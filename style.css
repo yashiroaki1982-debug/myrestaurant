@@ -1,0 +1,103 @@
+/* 全域設定 */
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 頁首導覽列 */
+nav {
+    width: 100%;
+    background-color: #333;
+    padding: 12px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-btn {
+    background-color: #fff;
+    color: #333;
+    padding: 6px 15px;
+    margin: 0 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 30px 0;
+    color: #222;
+}
+
+/* --- 強制三欄佈局關鍵：Grid --- */
+.container {
+    width: 95%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 強制切成左中右三等份 */
+    gap: 15px;
+    padding-bottom: 40px;
+}
+
+.menu-card {
+    border: 2px solid #555; /* 外框線 */
+    border-radius: 15px;    /* 圓角 */
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+/* 圖片大小統一設定 */
+.menu-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* 保持正方形，確保縮小時同步縮放 */
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* 三張卡片分別設定不同背景色 */
+.card-left { background-color: #fff3bf; }
+.card-center { background-color: #d3f9d8; }
+.card-right { background-color: #e7f5ff; }
+
+.menu-card h3 { font-size: 18px; margin: 5px 0; }
+.price { font-size: 20px; color: #e67e22; font-weight: bold; }
+.menu-card p { font-size: 14px; color: #444; }
+
+/* 下方資訊區與按鈕樣式 */
+.info-section {
+    width: 100%;
+    text-align: center;
+    padding: 40px 0;
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+}
+
+.action-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+footer {
+    width: 100%;
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
